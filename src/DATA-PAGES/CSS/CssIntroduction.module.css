@@ -1,0 +1,335 @@
+/* Main Layout */
+.introMain {
+  width: 80%;
+  margin: 0 auto;
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  padding: 2rem 0;
+  line-height: 1.7;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--primary-blue);
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 1.5rem 0 1rem;
+  color: var(--primary-green);
+}
+
+.description,
+.text {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+.list {
+  margin: 0.5rem 0 1rem 1.5rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Example Blocks */
+.exampleBlock {
+  margin: 2rem 0;
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.exampleBlock h3 {
+  margin-bottom: 0.8rem;
+  color: var(--primary-blue);
+}
+
+pre {
+  background: #1e1e1e;
+  color: #eee;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+  margin: 1rem 0;
+}
+
+.resultBox {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #f9f9f9;
+  margin-top: 1rem;
+}
+
+/* Comparison Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  background: #fff;
+  box-shadow: var(--shadow-soft);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.table th {
+  background: var(--primary-blue);
+  color: #fff;
+  text-align: center;
+  font-weight: 600;
+}
+
+.table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.table tr:hover {
+  background: #eef7ff;
+  transition: background 0.2s ease;
+}
+
+/* ------------------- Responsive ------------------- */
+@media (max-width: 992px) {
+  .introMain {
+    width: 90%;
+  }
+
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .subtitle {
+    font-size: 1.3rem;
+  }
+
+  pre {
+    font-size: 0.85rem;
+  }
+
+  .table th,
+  .table td {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .introMain {
+    width: 95%;
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .subtitle {
+    font-size: 1.2rem;
+  }
+
+  .description,
+  .text {
+    font-size: 0.95rem;
+  }
+
+  .exampleBlock {
+    padding: 1rem;
+  }
+
+  pre {
+    font-size: 0.8rem;
+    padding: 0.8rem;
+  }
+
+  /* Table scroll for small screens */
+  .table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .table th,
+  .table td {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+}
+
+.iconList {
+  list-style: none;
+  padding-left: 0;
+}
+
+.iconList li {
+  display: flex;
+  align-items: center;
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+.icon {
+  color: green;
+  font-size: 18px; /* small bullet */
+  margin-right: 8px;
+}
+.page {
+  padding: 20px;
+  background: #f8f9fa;
+  max-width: 80%;
+  margin: 10px auto;
+}
+
+.frame {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.block {
+  background: #e9ecef;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 200px 1fr 200px;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.explanation {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+@media (max-width: 900px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+/* ---------- Box Model demo (add to CssIntroduction.module.css) ---------- */
+
+.boxModelSection {
+  margin-top: 22px;
+  padding-top: 6px;
+}
+
+.boxModelArea {
+  background: #f6f8fa;          /* makes margin area visible */
+  padding: 18px;                /* space around the demo so margin shows */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.boxMargin {
+  width: 340px;                 /* fixed demo width for clarity */
+  margin: 24px;                 /* THIS is the "margin" being demonstrated */
+  position: relative;
+  /* no background so margin remains transparent and shows .boxModelArea */
+}
+
+.boxBorder {
+  position: relative;
+  border: 6px solid #2b2f33;    /* visible border layer */
+  box-sizing: border-box;       /* include border in element's box when needed */
+  background: #ffffff;
+}
+
+.boxPadding {
+  position: relative;
+  padding: 24px;                /* THIS is the padding area being demonstrated */
+  background: #eaf8ff;          /* subtle tint so padding is visible */
+}
+
+.boxContent {
+  background: #ffffff;
+  height: 120px;                /* content area height */
+  display: flex;
+  align-items: center;
+  justify-content: center;      /* centers the content inside the content box */
+  font-weight: 600;
+  color: #111827;
+  border-radius: 4px;
+}
+
+/* small labels that sit near the top-left of each demo layer */
+.label {
+  position: absolute;
+  top: -12px;
+  left: 8px;
+  background: rgba(17,24,39,0.9);
+  color: #fff;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* styling for the inline code block shown in the demo */
+.code {
+  background: #1e1e1e;
+  color: #eee;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin-top: 12px;
+  font-size: 0.9rem;
+}
+
+/* explanation steps list in the demo */
+.boxSteps {
+  margin-top: 12px;
+  line-height: 1.6;
+  color: #333;
+  padding-left: 18px;
+}
+.boxImage{
+  max-width: 400px;
+  height: auto;
+}
+.boxImage img{
+  max-width: 400px;
+  height: auto;
+}
+
+@media (max-width: 560px) {
+  .boxImage img{
+    max-width: 90%;
+    margin: 10px auto;
+  }
+}
+
+
+.subtitle{
+  padding: 10px 20px;
+}

@@ -1,0 +1,133 @@
+.tableMain {
+  max-width: 80%;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--primary-white);
+  border-radius: 10px;
+  box-shadow: var(--shadow-soft);
+}
+
+.tableMain h1 {
+  font-size: var(--fs-xlarge);
+  margin-bottom: 1rem;
+  color: var(--primary-black);
+}
+
+.tableMain p {
+  font-size: var(--fs-regular);
+  color: var(--text-light);
+  margin-bottom: 2rem;
+}
+
+/* Example container */
+.example {
+  margin-top: 1.5rem;
+  background: var(--gradient-light);
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.example h3 {
+  margin-bottom: 0.5rem;
+  color: var(--primary-black);
+}
+
+pre {
+  background: #f4f4f4;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+code {
+  font-family: "Courier New", monospace;
+  font-size: var(--fs-small);
+  color: var(--primary-black);
+}
+
+/* Result Table */
+.result {
+  margin-top: 1rem;
+  overflow-x: auto; /* Enable horizontal scroll for small screens */
+}
+
+.result table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  min-width: 500px; /* prevents table from collapsing too much */
+}
+
+.result th,
+.result td {
+  border: 1px solid var(--border-gray);
+  padding: 0.75rem;
+  font-size: var(--fs-small);
+}
+
+.result th {
+  background: var(--primary-green);
+  color: var(--primary-white);
+}
+
+.result caption {
+  caption-side: top;
+  font-weight: bold;
+  font-size: var(--fs-regular);
+  margin-bottom: 0.5rem;
+  color: var(--primary-black);
+}
+
+.result tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .tableMain {
+    max-width: 90%;
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .tableMain {
+    max-width: 95%;
+    padding: 1rem;
+  }
+
+  .tableMain h1 {
+    font-size: 1.5rem;
+  }
+
+  .tableMain p {
+    font-size: 0.95rem;
+  }
+
+  .result th,
+  .result td {
+    padding: 0.5rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .tableMain {
+    padding: 0.8rem;
+  }
+
+  .tableMain h1 {
+    font-size: 1.25rem;
+  }
+
+  .result table {
+    min-width: 400px; /* ensure proper scroll */
+  }
+
+  .result th,
+  .result td {
+    padding: 0.4rem;
+    font-size: 0.8rem;
+  }
+}

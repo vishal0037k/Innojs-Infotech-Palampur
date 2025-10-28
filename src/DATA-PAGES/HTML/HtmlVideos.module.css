@@ -1,0 +1,136 @@
+/* Container */
+.videosMain {
+  max-width: 80vw;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--gradient-light);
+  border-radius: 12px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* Title */
+.title {
+  font-size: var(--fs-xlarge);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--primary-black);
+}
+
+/* Description */
+.description {
+  font-size: var(--fs-regular);
+  color: var(--text-light);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+/* Section */
+.section {
+  margin-bottom: 2.5rem;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: var(--fs-large);
+  margin-bottom: 1rem;
+  color: var(--primary-blue);
+  border-left: 4px solid var(--primary-green);
+  padding-left: 10px;
+}
+
+/* Example Block */
+.exampleBlock {
+  background-color: rgba(181, 240, 250, 0.2);
+  border: 1px solid var(--border-gray);
+  border-radius: 10px;
+  padding: 1rem;
+  margin-top: 1rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.exampleBlock h3 {
+  font-size: var(--fs-medium);
+  margin-bottom: 0.5rem;
+  color: var(--primary-black);
+}
+
+/* Code block */
+code {
+  background-color: rgba(181, 240, 250, 0.2);
+  color: #d6336c;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+pre {
+  background: #f8f8f8;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: var(--fs-small);
+  margin-bottom: 1rem;
+  border: 1px solid var(--border-gray);
+}
+
+/* List */
+.list {
+  margin: 1rem 0 1.5rem 1.2rem;
+  color: var(--text-dark);
+}
+.list li {
+  margin-bottom: 0.5rem;
+  font-size: var(--fs-regular);
+}
+
+/* Videos */
+.exampleBlock video {
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  max-width: 100%;
+  display: block;
+  box-shadow: var(--shadow-soft);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .videosMain {
+    max-width: 90%;
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .videosMain {
+    max-width: 95%;
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .subtitle {
+    font-size: 1.2rem;
+  }
+
+  .exampleBlock {
+    padding: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .videosMain {
+    padding: 0.8rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  pre {
+    font-size: 0.8rem;
+    padding: 8px;
+  }
+}

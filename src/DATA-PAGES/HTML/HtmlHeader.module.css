@@ -1,0 +1,71 @@
+.wrapper {
+  display: flex;
+}
+
+/* Toggle Button */
+.toggleBtn {
+  position: fixed;
+  top: 80px;
+  right: 15px;
+  background: var(--primary-green); /* changed from black */
+  color: var(--primary-white);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  z-index: 1100;
+  transition: background 0.3s ease;
+}
+.toggleBtn:hover {
+  background: var(--primary-blue); /* changed from green */
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100vh;
+  background: var(--primary-white);
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: left 0.3s ease;
+  overflow-y: auto;
+  z-index: 1000;
+}
+.sidebar.open {
+  left: 0;
+}
+
+/* Sidebar Title */
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: var(--primary-black);
+}
+
+/* Sidebar Menu */
+.menu {
+  list-style: none;
+  padding: 0;
+}
+.menu li {
+  padding: 10px 5px;
+  cursor: pointer;
+  color: var(--primary-black); /* changed from text-dark */
+  border-radius: 5px;
+  transition: background 0.2s, color 0.2s;
+  list-style-type: none; /* removed underline */
+}
+/* Remove underline from links in sidebar menu */
+.menu a {
+  text-decoration: none;
+  color: inherit; /* makes it take the li color */
+}
+
+.menu li:hover {
+  background: var(--gradient-green-blue);
+  color: var(--primary-white);
+}

@@ -1,0 +1,210 @@
+.HtmlTagsMain {
+    max-width: 85%;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: var(--primary-white);
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+    line-height: 1.6;
+}
+
+.extraClass {
+    border-left: 1px solid var(--primary-green);
+    padding-left: 1rem;
+}
+
+/* Main Titles */
+.title {
+    font-size: var(--fs-xlarge);
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-align: center;
+    color: var(--primary-black);
+}
+
+.sectionTitle {
+    font-size: var(--fs-large);
+    margin: 2rem 0 1rem;
+    color: var(--primary-green);
+    border-bottom: 2px solid var(--primary-green);
+    padding-bottom: 0.3rem;
+}
+
+.sectionParagraph {
+    font-size: var(--fs-regular);
+    margin-bottom: 1rem;
+    color: var(--text-light);
+}
+
+/* Subtitles */
+.flexTitle {
+    font-size: 1.2rem;
+    margin: 1.5rem 0 0.5rem;
+    font-weight: bold;
+    color: var(--primary-black);
+}
+
+.flexParagraph {
+    font-size: var(--fs-regular);
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+/* Code examples */
+.exampleBlock {
+    background: #6fffc34c;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    overflow-x: auto;
+}
+
+.exampleBlock code {
+    display: block;
+    background: #eee;
+    padding: 0.75rem;
+    border-radius: 6px;
+    font-family: "Courier New", monospace;
+    font-size: var(--fs-small);
+    color: #d6336c;
+    margin-bottom: 0.75rem;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+/* Example results */
+.exampleResult {
+    background: #fff;
+    border: 1px dashed #aaa;
+    padding: 0.75rem;
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+.exampleResult p,
+.exampleResult a,
+.exampleResult img,
+.exampleResult form,
+.exampleResult table {
+    font-size: var(--fs-regular);
+    color: var(--primary-black);
+}
+
+/* Highlight class */
+.highlight {
+    background: yellow;
+    padding: 0.2rem 0.4rem;
+    border-radius: 3px;
+}
+
+/* Table adjustments */
+.exampleResult table {
+    border-collapse: collapse;
+    margin-top: 0.5rem;
+    width: 100%;
+}
+
+.exampleResult th,
+.exampleResult td {
+    padding: 0.5rem 1rem;
+    border: 1px solid #444;
+    text-align: left;
+}
+
+/* ----------------------------- */
+/* Responsive Breakpoints        */
+/* ----------------------------- */
+
+/* Tablets & mid devices */
+@media (max-width: 768px) {
+    .HtmlTagsMain {
+        max-width: 95vw;
+        margin: 10px auto;
+        padding: 1.2rem;
+    }
+
+    input, select, textarea {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .title {
+        font-size: 1.5rem;
+    }
+
+    .sectionTitle {
+        font-size: 1.2rem;
+    }
+
+    .flexTitle {
+        font-size: 1.1rem;
+    }
+
+    .exampleBlock code {
+        font-size: 0.85rem;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .HtmlTagsMain {
+        padding: 1rem;
+    }
+
+    .title {
+        font-size: 1.3rem;
+    }
+
+    .sectionTitle {
+        font-size: 1rem;
+    }
+
+    .flexTitle {
+        font-size: 1rem;
+    }
+
+    .exampleBlock code {
+        font-size: 0.75rem;
+    }
+
+    table, .exampleResult {
+        font-size: 0.85rem;
+    }
+}
+
+/* Ultra-small devices (Galaxy Z Fold, 280–320px) */
+@media (max-width: 320px) {
+    .HtmlTagsMain {
+        padding: 0.8rem;
+        margin: 5px auto;
+    }
+
+    .title {
+        font-size: 1.1rem;
+    }
+
+    .sectionTitle {
+        font-size: 0.9rem;
+    }
+
+    .flexTitle {
+        font-size: 0.9rem;
+    }
+
+    .exampleBlock code {
+        font-size: 0.7rem;
+        padding: 0.5rem;
+    }
+
+    .exampleResult {
+        font-size: 0.8rem;
+        padding: 0.5rem;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}

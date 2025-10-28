@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Brand Colors */
+  --primary-green: #5BC086;
+  --primary-blue: #4AB6B6;
+  --primary-black: #111111;
+  --primary-white: #ffffff;
+  --text-dark: #222222;
+  --text-light: #666666;
+  --border-gray: #dddddd;
+
+  /* Gradients */
+  --gradient-green-blue: linear-gradient(135deg, #5BC086, #4AB6B6);
+  --gradient-light: linear-gradient(135deg, #f9fdf9, #f0fbfa);
+  --gradient-dark: linear-gradient(135deg, #111111, #333333);
+
+  /* Shadows */
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-medium: 0 6px 20px rgba(0, 0, 0, 0.15);
+
+  /* Font Sizes */
+  --fs-small: 0.9rem;
+  /* small text */
+  --fs-regular: 1rem;
+  /* normal body */
+  --fs-medium: 1.1rem;
+  /* nav items */
+  --fs-large: 1.4rem;
+  /* section titles */
+  --fs-xlarge: 2rem;
+  /* big headings */
+}
+
+/* Base Typography */
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: var(--primary-white);
+  color: var(--text-dark);
+  font-size: var(--fs-regular);
+  line-height: 1.6;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  color: var(--primary-black);
+  letter-spacing: -0.5px;
+}
+
+h1 {
+  font-size: var(--fs-xlarge);
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+/* Navbar links (like in your screenshot) */
+.nav-link {
+  font-size: var(--fs-medium);
+  font-weight: 500;
+  color: var(--text-dark);
+  padding: 0.5rem 1rem;
+  transition: 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--primary-green);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+  font-size: var(--fs-regular);
+}
+
+.btn-primary {
+  background: var(--gradient-green-blue);
+  color: var(--primary-white);
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-primary:hover {
+  box-shadow: var(--shadow-medium);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--primary-green);
+  color: var(--primary-green);
+}
+
+.btn-outline:hover {
+  background: var(--primary-green);
+  color: var(--primary-white);
+}
+
+/* Inputs */
+input,
+textarea {
+  padding: 10px 12px;
+  border: 1px solid var(--border-gray);
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+  font-size: var(--fs-regular);
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 3px rgba(91, 192, 134, 0.2);
+}
+
+code {
+  font-family: "Courier New", monospace;
+  font-size: var(--fs-small);
+  color: #d6336c;
+}

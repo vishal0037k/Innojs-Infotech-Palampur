@@ -1,0 +1,55 @@
+.commentsMain {
+  max-width: 80%;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--primary-white);
+  border-radius: 10px;
+  box-shadow: var(--shadow-soft);
+}
+
+.commentsMain h1 {
+  font-size: var(--fs-xlarge);
+  margin-bottom: 1rem;
+  color: var(--primary-black);
+}
+
+.commentsMain p {
+  font-size: var(--fs-regular);
+  color: var(--text-light);
+  margin-bottom: 2rem;
+}
+
+.example {
+  margin-top: 1.5rem;
+  background: var(--gradient-light);
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.example h3 {
+  margin-bottom: 0.5rem;
+  color: var(--primary-black);
+}
+
+pre {
+  background: #f4f4f4;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+
+
+.result {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px dashed var(--border-gray);
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.result p,
+.result h2 {
+  margin: 0.5rem 0;
+}

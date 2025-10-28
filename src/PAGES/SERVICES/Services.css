@@ -1,0 +1,137 @@
+/* Text Styles */
+.card p {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #444; /* softer dark gray */
+}
+
+.card p.small {
+  font-size: 14px;
+  color: #666; /* lighter gray */
+}
+
+/* Button Styles */
+.btn-001 {
+  padding: 8px 20px;
+  margin-top: 10px;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Button color variants (light shades) */
+.btn-001.green {
+  background-color: #7bdcb5; /* soft mint green */
+  color: #1d3b2a;
+}
+
+.btn-001.red {
+  background-color: #ffb3c1; /* pastel pink/red */
+  color: #4a1c23;
+}
+
+.btn-001:hover {
+  transform: scale(1.05);
+  opacity: 0.95;
+}
+
+/* Corner Arrow */
+.go-corner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  top: 0;
+  right: 0;
+  background-color: #a7d8de; /* light teal */
+  border-radius: 0 4px 0 32px;
+}
+
+.go-arrow {
+  margin-top: -4px;
+  margin-right: -4px;
+  color: white;
+  font-family: courier, sans;
+}
+
+/* Card Styles */
+.card1, .card2, .card3, .card4 {
+  display: block;
+  position: relative;
+  max-width: 262px;
+  background-color: #f9fbfc; /* very light gray-blue background */
+  border-radius: 8px;
+  padding: 32px 24px;
+  margin: 12px;
+  text-decoration: none;
+  z-index: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Card Hover Pseudo-element */
+.card1:before, .card2:before, .card3:before, .card4:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -16px;
+  right: -16px;
+  background: #d4f1f4; /* pastel cyan */
+  height: 32px;
+  width: 32px;
+  border-radius: 32px;
+  transform: scale(1);
+  transform-origin: 50% 50%;
+  transition: transform 0.25s ease-out;
+}
+
+/* Card Hover Effects */
+.card1:hover:before, .card2:hover:before, .card3:hover:before, .card4:hover:before {
+  transform: scale(21);
+}
+
+/* Card Text Hover Color */
+.card1:hover p, .card2:hover p, .card3:hover p, .card4:hover p {
+  color: #2c2c2c; /* keep text readable on pastel bg */
+}
+
+/* Cards Container */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.card1, .card2, .card3, .card4 {
+  flex: 1 1 260px; 
+  max-width: 260px;
+  min-width: 220px; 
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  margin: 40px 0 20px 0;
+  font-size: 2rem;
+  color: #333; /* softer black */
+}
+
+/* Optional: change corner color dynamically */
+.btn-001.green + .go-corner,
+.btn-001.green ~ .go-corner {
+  background-color: #7bdcb5; /* soft mint */
+}
+
+.btn-001.red + .go-corner,
+.btn-001.red ~ .go-corner {
+  background-color: #ffb3c1; /* pastel pink */
+}

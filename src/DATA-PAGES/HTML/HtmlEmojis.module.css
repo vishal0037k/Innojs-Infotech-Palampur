@@ -1,0 +1,153 @@
+/* Main Container */
+.emojisMain {
+  max-width: 80vw;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--gradient-light);
+  border-radius: 12px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* Title */
+.title {
+  font-size: var(--fs-xlarge);
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--primary-black);
+}
+
+/* Description */
+.description {
+  font-size: var(--fs-regular);
+  color: var(--text-light);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Section */
+.section {
+  margin-bottom: 2.5rem;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: var(--fs-large);
+  margin-bottom: 1rem;
+  color: var(--primary-blue);
+  border-left: 4px solid var(--primary-green);
+  padding-left: 10px;
+}
+
+/* Search Input */
+.searchInput {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-gray);
+  font-size: var(--fs-regular);
+  margin-bottom: 1.5rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.searchInput:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 8px rgba(0, 153, 255, 0.2);
+}
+
+/* Emoji Grid */
+.emojiGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+/* Emoji Card */
+.emojiCard {
+  background: #fff;
+  border: 1px solid var(--border-gray);
+  border-radius: 10px;
+  text-align: center;
+  padding: 1rem;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.2s ease;
+}
+
+.emojiCard:hover {
+  transform: translateY(-4px);
+}
+
+.emoji {
+  font-size: 2rem;
+  display: block;
+}
+
+.emojiName {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  color: var(--text-dark);
+}
+
+.emojiEntity {
+  font-size: 0.8rem;
+  color: #d6336c;
+  display: block;
+  margin-top: 4px;
+}
+
+/* No Result */
+.noResult {
+  text-align: center;
+  font-size: var(--fs-regular);
+  color: var(--text-light);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .emojiGrid {
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  }
+
+  .emoji {
+    font-size: 1.6rem;
+  }
+
+  .emojiName {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .emojiGrid {
+    grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+  }
+
+  .emoji {
+    font-size: 1.4rem;
+  }
+
+  .emojiName {
+    font-size: 0.7rem;
+  }
+}
+/* Filter Bar */
+.filterBar {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.categorySelect {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-gray);
+  font-size: var(--fs-regular);
+  background: #fff;
+  box-shadow: var(--shadow-soft);
+}
+code{
+    word-break: break-all;
+}

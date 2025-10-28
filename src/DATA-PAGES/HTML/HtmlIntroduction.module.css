@@ -1,0 +1,86 @@
+.IntroMain {
+  max-width: 80%;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--primary-white);
+  border-radius: 10px;
+  box-shadow: var(--shadow-soft);
+  line-height: 1.6;
+}
+
+.title {
+  font-size: var(--fs-xlarge);
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: var(--primary-black);
+  text-align: center;
+}
+
+.subtitle {
+  font-size: var(--fs-large);
+  margin: 1.5rem 0 0.75rem;
+  color: var(--primary-green);
+  border-left: 4px solid var(--primary-green);
+  padding-left: 0.5rem;
+}
+
+.paragraph {
+  font-size: var(--fs-regular);
+  color: var(--text-light);
+  margin-bottom: 1rem;
+}
+
+.list {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.list li {
+  margin-bottom: 0.5rem;
+  font-size: var(--fs-regular);
+  color: var(--primary-black);
+}
+
+.codeBlock {
+  background: #f4f4f4;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin: 1rem 0;
+
+}
+
+.codeBlock pre {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  font-size: var(--fs-small);
+  color: var(--primary-black);
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.codec {
+    color: #d6336c;
+    background-color: rgb(222, 252, 250);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .IntroMain {
+    max-width: 95%;
+    padding: 1.5rem;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .subtitle {
+    font-size: 1.2rem;
+  }
+
+  .paragraph,
+  .list li {
+    font-size: 0.95rem;
+  }
+}

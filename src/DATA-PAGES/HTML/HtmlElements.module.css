@@ -1,0 +1,157 @@
+/* Main Container */
+.elementsMain {
+  max-width: 80vw;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--gradient-light);
+  border-radius: 12px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* Title */
+.title {
+  font-size: var(--fs-xlarge);
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--primary-black);
+}
+
+/* General Text */
+.description,
+.text {
+  font-size: var(--fs-regular);
+  color: var(--text-light);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+/* Section */
+.section {
+  margin-bottom: 2.5rem;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: var(--fs-large);
+  margin-bottom: 1rem;
+  color: var(--primary-blue);
+  border-left: 4px solid var(--primary-green);
+  padding-left: 10px;
+}
+
+/* Example Block */
+.exampleBlock {
+  background-color: rgba(181, 240, 250, 0.2);
+  border: 1px solid var(--border-gray);
+  border-radius: 10px;
+  padding: 1rem;
+  margin-top: 1rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.exampleBlock h3 {
+  font-size: var(--fs-medium);
+  margin-bottom: 0.5rem;
+  color: var(--primary-black);
+}
+
+/* Code Styles */
+code {
+  background-color: rgba(181, 240, 250, 0.2);
+  color: #d6336c;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+pre {
+  background: #f8f8f8;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: var(--fs-small);
+  margin-bottom: 1rem;
+  border: 1px solid var(--border-gray);
+}
+
+/* Demo Elements */
+.demoText {
+  font-size: var(--fs-regular);
+  color: var(--text-dark);
+}
+
+.demoHeadings h1,
+.demoHeadings h2,
+.demoHeadings h3 {
+  margin: 0.5rem 0;
+  color: var(--primary-black);
+}
+
+.demoLink {
+  color: var(--primary-blue);
+  text-decoration: underline;
+  font-size: var(--fs-regular);
+}
+
+.demoImage {
+  margin-top: 0.5rem;
+  max-width: 150px;
+  border-radius: 6px;
+  border: 1px solid var(--border-gray);
+}
+
+/* Block vs Inline Demo */
+.demoBlock {
+  background: lightblue;
+  padding: 8px;
+  margin-bottom: 0.5rem;
+  border-radius: 4px;
+}
+
+.demoInline {
+  background: lightgreen;
+  padding: 4px 8px;
+  margin-right: 6px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .elementsMain {
+    max-width: 90%;
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .elementsMain {
+    max-width: 95%;
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .subtitle {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .elementsMain {
+    padding: 0.8rem;
+  }
+
+  .description,
+  .text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  pre {
+    font-size: 0.8rem;
+    padding: 8px;
+  }
+}

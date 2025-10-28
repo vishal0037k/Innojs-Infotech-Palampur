@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.cssHomeLayout {
+  width: 80vw;
+  margin: 0 auto;
+  font-family: 'Poppins', sans-serif;
+  padding: 2rem 0;
+  color: #222;
+}
+.hc2{
+    text-align: center;
+    margin: 30px auto;
+}
+.cssContent {
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #333;
+}
+
+.cssCards {
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.cssCard {
+  flex: 1 1 calc(50% - 1rem);
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.cssCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.cssCard h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.25rem;
+  color: #111;
+}
+
+.cssCard p {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+/* Card Header */
+.cardHeader {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  margin: -1.5rem -1.5rem 1rem -1.5rem;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.gradientGreen {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+}
+
+.gradientBlue {
+  background: linear-gradient(135deg, #36d1dc 0%, #5b86e5 100%);
+}
+
+.cardIcon {
+  font-size: 2.5rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  border: none;
+}
+
+.btnPrimary {
+  background: #2575fc;
+  color: #fff;
+}
+
+.btnPrimary:hover {
+  background: #1a5edb;
+}
+
+.btnOutline {
+  border: 2px solid #2575fc;
+  background: transparent;
+  color: #2575fc;
+}
+
+.btnOutline:hover {
+  background: #2575fc;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cssCards {
+    flex-direction: column;
+  }
+
+  .cssCard {
+    flex: 1 1 100%;
+  }
+}
